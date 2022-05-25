@@ -1,1 +1,1 @@
-Welcome to the Optilog-Client wiki!
+**欢迎使用Optilog!**
