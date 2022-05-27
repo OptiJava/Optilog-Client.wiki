@@ -12,7 +12,7 @@ OptilogServer的配置文件与客户端有所不同：
 \
 #在'附加功能'那一章中提到的功能OptilogServer都没有，他只是一个没有感情的收日志机器人。。。但OptilogServer也可以像客户端那样log.xxx("")
 \
-#开始接收日志的命令是：log.command("%StartServer");
+#开始接收由客户端发出的日志的命令是：log.command("%StartServer");这条语句实际上就是开始监听你在配置文件上写的socketNumber端口号的那个端口
 \
 `{`
 \
