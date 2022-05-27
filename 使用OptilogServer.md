@@ -21,7 +21,7 @@ OptilogServer的配置文件与客户端有所不同：
   `"printError": true,`
 \
   `"printPath": "D:\\Program\\logs",` <-这是文件输出路径
-\ 
+
  `"printWarn": true,`
 \
   `"printDebug": true,`
