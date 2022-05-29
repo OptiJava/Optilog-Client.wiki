@@ -1,4 +1,6 @@
-**欢迎使用Optilog!**
+# 欢迎使用Optilog!
+
+**在使用之前，一定要仔细看wiki!**
 
 Optilog支持Java9及以上，但Java11以下可能不稳定，建议Java11及以上
 
