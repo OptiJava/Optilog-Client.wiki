@@ -1,10 +1,10 @@
 _**使用OptilogServer**_
 
-OptilogServer（简称OS），是一个通过Socket使用UDP协议的远程日志接收系统，可以接受由OptilogClient发出的日志。
+OptilogServer~~简称OS~~，是一个通过Socket使用UDP协议的远程日志接收系统，可以接受由OptilogClient发出的日志。
 \
 首先，你要下载的OptilogServer（最新版本的OptilogServer要搭配最新版的OptilogClient，否则可能有兼容问题）
 \
-地址：[OptilogServer-releases](github.com/OptiJava/Optilog-Server/releases)
+地址：[OptilogServer-Latest-Releases](https://github.com/OptiJava/Optilog-Server/releases/latest)
 \
 OptilogServer的配置文件与客户端有所不同：
 \
