@@ -10,6 +10,8 @@ Optilog的示例代码在src/test/java/com/optilog/Optilog.java中有，src/test
 
 ## 注意事项
 **请尽量使用yaml配置文件，因为yaml格式的配置文件更加简洁、方便，目前正在开发第二代xml配置文件，将会更加简洁、直观**
+\
+**在2022/6/13最新的提交中，Optilog已经停止对json格式配置文件的支持，因为他过于繁杂，其他配置文件格式将会被进一步优化，详情以Optilog生成的配置文件为准**
 
 ## 目录 Content 
 1.[基本功能介绍 Introduction to basic functions](https://github.com/OptiJava/Optilog-Client/wiki/%E5%BC%80%E5%A7%8B)
