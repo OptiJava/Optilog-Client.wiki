@@ -8,6 +8,9 @@ Optilog的示例代码在src/test/java/com/optilog/Optilog.java中有，src/test
 \
 **那里面的OptilogTest.java、JavaTest.java、Test.java、PerformanceTester.java都是我测试用的，不是代码样例**
 
+## 注意事项
+**请尽量使用yaml配置文件，因为yaml格式的配置文件更加简洁、方便，目前正在开发第二代xml配置文件，将会更加简洁、直观**
+
 ## 目录 Content 
 1.[基本功能介绍 Introduction to basic functions](https://github.com/OptiJava/Optilog-Client/wiki/%E5%BC%80%E5%A7%8B)
 
